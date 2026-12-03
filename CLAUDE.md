@@ -16,6 +16,10 @@ explicación con Grad-CAM. Frontend HTML/CSS/JS sin frameworks. Despliegue con D
 - training/ — (a crear) código de entrenamiento reproducible, basado en notebooks/torchDogF.ipynb
 - data/ — dataset de Kaggle (no se sube a Git). data/test solo se usa en verificacion/linea_base.py
 - verificacion/ — controles automáticos y línea base. NO se modifican: son la vara de medir.
+  Desde el 2026-12-03 la línea base mide (a) el test reconstruido sin fuga (verificacion/particiones_nuevas.csv,
+  split_new == "test", 389 imágenes) y (b) la prueba externa de 44 fotos con el pipeline completo
+  (verificacion/externas/externas.csv; las imágenes no están en Git). Las particiones originales valid/ y test/
+  de Kaggle ya no son vara: tienen fuga. Las 44 externas no se usan para ajustar umbrales (eso es H7, con otro conjunto).
 
 ## Reglas
 1. Un solo preprocesamiento de evaluación, definido en backend/app/transforms.py y compartido por la app,
