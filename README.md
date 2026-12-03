@@ -18,14 +18,15 @@ El usuario sube una foto o la toma con la cámara, y la aplicación:
    - Hipersensibilidad
    - Demodicosis
    - Tiña
-   - Saludable
-4. **Muestra el resultado:**
-   - la enfermedad más probable y su confianza;
+   - Saludable (se muestra como «No se detectaron signos de las condiciones evaluadas», con un aviso
+     de que el resultado no descarta una enfermedad, en especial tiña)
+4. **Muestra la clasificación:**
+   - la clase más probable y su confianza;
    - las 3 clases más probables;
    - un mapa de calor **Grad-CAM** con las zonas en las que se fijó el modelo;
    - una ficha informativa: signos, si es contagiosa y una recomendación.
 
-Si la confianza es menor al 60 %, el resultado se informa como **no concluyente** en lugar de dar un diagnóstico.
+Si la confianza es menor al 60 %, el resultado se informa como **no concluyente** en lugar de dar una clasificación.
 
 ## Estructura
 
@@ -97,7 +98,7 @@ Los comandos deben ejecutarse desde la carpeta raíz del proyecto, porque las ru
 
 | `status` | Significado |
 |---|---|
-| `ok` | Hay diagnóstico. |
+| `ok` | Hay clasificación. |
 | `borrosa` | La foto está borrosa. |
 | `no_valida` | La foto no parece piel de perro. |
 | `baja_confianza` | El modelo no llegó al 60 % de confianza. |

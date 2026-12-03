@@ -19,3 +19,10 @@ Thumbs.db
 data/
 verificacion/resultados/*.json
 training/salidas/
+
+# Modelos anteriores: se conservan en local, no en el repo
+backend/models/*_anterior.pth
+
+# Prueba externa: solo se versiona el listado (las imágenes se descargan de sus fuentes)
+verificacion/externas/*
+!verificacion/externas/externas.csv

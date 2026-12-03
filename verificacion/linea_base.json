@@ -1,105 +1,515 @@
 {
-  "fecha": "2026-11-14T22:05:39+00:00",
+  "fecha": "2026-12-03T04:50:55+00:00",
   "modelo": "backend\\models\\model_final_resnet50.pth",
-  "particion": "test",
+  "sha256_modelo": "66f42d1a26d2002c8d185f442fff7d4ff04b4b85acc808bcb9997050e4049aef",
   "preprocesamiento": "app",
-  "n": 433,
-  "exactitud": 0.953810623556582,
-  "f1_macro": 0.9470020084034737,
-  "por_clase": {
-    "Dermatitis": {
-      "precision": 0.9,
-      "recall": 0.9545454545454546,
-      "f1-score": 0.9264705882352942,
-      "support": 66.0
+  "particiones": "particiones_nuevas.csv",
+  "particion": "test",
+  "test": {
+    "n": 389,
+    "exactitud": 0.9331619537275064,
+    "f1_macro": 0.8997495207662882,
+    "por_clase": {
+      "Dermatitis": {
+        "precision": 0.9322033898305084,
+        "recall": 0.8461538461538461,
+        "f1-score": 0.8870967741935484,
+        "support": 65.0
+      },
+      "Fungal_infections": {
+        "precision": 0.8536585365853658,
+        "recall": 0.875,
+        "f1-score": 0.8641975308641975,
+        "support": 40.0
+      },
+      "Healthy": {
+        "precision": 0.9736842105263158,
+        "recall": 0.9736842105263158,
+        "f1-score": 0.9736842105263158,
+        "support": 76.0
+      },
+      "Hypersensitivity": {
+        "precision": 0.6666666666666666,
+        "recall": 0.8,
+        "f1-score": 0.7272727272727273,
+        "support": 20.0
+      },
+      "demodicosis": {
+        "precision": 0.975,
+        "recall": 1.0,
+        "f1-score": 0.9873417721518988,
+        "support": 78.0
+      },
+      "ringworm": {
+        "precision": 0.963302752293578,
+        "recall": 0.9545454545454546,
+        "f1-score": 0.958904109589041,
+        "support": 110.0
+      }
     },
-    "Fungal_infections": {
-      "precision": 0.92,
-      "recall": 0.8518518518518519,
-      "f1-score": 0.8846153846153846,
-      "support": 54.0
-    },
-    "Healthy": {
-      "precision": 0.9295774647887324,
-      "recall": 0.9565217391304348,
-      "f1-score": 0.9428571428571428,
-      "support": 69.0
-    },
-    "Hypersensitivity": {
-      "precision": 1.0,
-      "recall": 0.9310344827586207,
-      "f1-score": 0.9642857142857143,
-      "support": 29.0
-    },
-    "demodicosis": {
-      "precision": 0.9803921568627451,
-      "recall": 1.0,
-      "f1-score": 0.9900990099009901,
-      "support": 100.0
-    },
-    "ringworm": {
-      "precision": 0.9823008849557522,
-      "recall": 0.9652173913043478,
-      "f1-score": 0.9736842105263158,
-      "support": 115.0
-    }
-  },
-  "clases": [
-    "Dermatitis",
-    "Fungal_infections",
-    "Healthy",
-    "Hypersensitivity",
-    "demodicosis",
-    "ringworm"
-  ],
-  "matriz_confusion": [
-    [
-      63,
-      1,
-      0,
-      0,
-      0,
-      2
+    "clases": [
+      "Dermatitis",
+      "Fungal_infections",
+      "Healthy",
+      "Hypersensitivity",
+      "demodicosis",
+      "ringworm"
     ],
-    [
-      2,
-      46,
-      4,
-      0,
-      2,
-      0
-    ],
-    [
-      2,
-      1,
-      66,
-      0,
-      0,
-      0
-    ],
-    [
-      0,
-      1,
-      1,
-      27,
-      0,
-      0
-    ],
-    [
-      0,
-      0,
-      0,
-      0,
-      100,
-      0
-    ],
-    [
-      3,
-      1,
-      0,
-      0,
-      0,
-      111
+    "matriz_confusion": [
+      [
+        55,
+        3,
+        0,
+        2,
+        1,
+        4
+      ],
+      [
+        1,
+        35,
+        0,
+        4,
+        0,
+        0
+      ],
+      [
+        0,
+        2,
+        74,
+        0,
+        0,
+        0
+      ],
+      [
+        1,
+        1,
+        2,
+        16,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        78,
+        0
+      ],
+      [
+        2,
+        0,
+        0,
+        2,
+        1,
+        105
+      ]
     ]
-  ]
+  },
+  "externa": {
+    "n": 44,
+    "n_evaluables": 35,
+    "correctas": 10,
+    "no_concluyentes": 13,
+    "errores_emitidos": 12,
+    "recall": {
+      "Dermatitis": 0.0,
+      "Fungal_infections": 0.4,
+      "Healthy": 0.6,
+      "Hypersensitivity": 0.2,
+      "demodicosis": 0.16666666666666666,
+      "ringworm": 0.3333333333333333
+    },
+    "tinas_como_sanas": 3,
+    "tinas_como_sanas_archivos": [
+      "tina_umn_1.jpg",
+      "tina_umn_2.jpg",
+      "tina_umn_3.jpg"
+    ],
+    "matriz_confusion": {
+      "filas": [
+        "Dermatitis",
+        "Fungal_infections",
+        "Healthy",
+        "Hypersensitivity",
+        "demodicosis",
+        "ringworm"
+      ],
+      "columnas": [
+        "Dermatitis",
+        "Fungal_infections",
+        "Healthy",
+        "Hypersensitivity",
+        "demodicosis",
+        "ringworm",
+        "no_concluyente"
+      ],
+      "valores": [
+        [
+          0,
+          1,
+          0,
+          1,
+          0,
+          1,
+          2
+        ],
+        [
+          1,
+          2,
+          0,
+          1,
+          0,
+          1,
+          0
+        ],
+        [
+          0,
+          0,
+          3,
+          0,
+          0,
+          0,
+          2
+        ],
+        [
+          1,
+          0,
+          0,
+          1,
+          0,
+          0,
+          3
+        ],
+        [
+          1,
+          0,
+          0,
+          0,
+          1,
+          0,
+          4
+        ],
+        [
+          0,
+          0,
+          3,
+          1,
+          0,
+          3,
+          2
+        ]
+      ]
+    },
+    "detalle": [
+      {
+        "archivo": "tina_cdc_15309.jpg",
+        "condicion_esperada": "tina",
+        "status": "ok",
+        "clase": "ringworm",
+        "confianza": 0.9959098100662231
+      },
+      {
+        "archivo": "tina_cdc_15310.jpg",
+        "condicion_esperada": "tina",
+        "status": "ok",
+        "clase": "ringworm",
+        "confianza": 0.6032994985580444
+      },
+      {
+        "archivo": "tina_cdc_16619.jpg",
+        "condicion_esperada": "tina",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "tina_cdc_22263.jpg",
+        "condicion_esperada": "tina",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "tina_cdc_28512.jpg",
+        "condicion_esperada": "tina",
+        "status": "ok",
+        "clase": "Hypersensitivity",
+        "confianza": 0.9027740359306335
+      },
+      {
+        "archivo": "tina_umn_1.jpg",
+        "condicion_esperada": "tina",
+        "status": "ok",
+        "clase": "Healthy",
+        "confianza": 0.7152212858200073
+      },
+      {
+        "archivo": "tina_umn_2.jpg",
+        "condicion_esperada": "tina",
+        "status": "ok",
+        "clase": "Healthy",
+        "confianza": 0.8963104486465454
+      },
+      {
+        "archivo": "tina_umn_3.jpg",
+        "condicion_esperada": "tina",
+        "status": "ok",
+        "clase": "Healthy",
+        "confianza": 0.9495156407356262
+      },
+      {
+        "archivo": "tina_umn_7.jpg",
+        "condicion_esperada": "tina",
+        "status": "ok",
+        "clase": "ringworm",
+        "confianza": 0.7283734083175659
+      },
+      {
+        "archivo": "demodicosis_umn_1.jpg",
+        "condicion_esperada": "demodicosis",
+        "status": "ok",
+        "clase": "Dermatitis",
+        "confianza": 0.7728247046470642
+      },
+      {
+        "archivo": "demodicosis_umn_3.jpg",
+        "condicion_esperada": "demodicosis",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "demodicosis_umn_4.jpg",
+        "condicion_esperada": "demodicosis",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "demodicosis_umn_6.jpg",
+        "condicion_esperada": "demodicosis",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "demodicosis_umn_9.jpg",
+        "condicion_esperada": "demodicosis",
+        "status": "ok",
+        "clase": "demodicosis",
+        "confianza": 0.8341038823127747
+      },
+      {
+        "archivo": "demodicosis_umn_10.jpg",
+        "condicion_esperada": "demodicosis",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "fungica_malassezia_umn_1.jpg",
+        "condicion_esperada": "infecciones_fungicas",
+        "status": "ok",
+        "clase": "Fungal_infections",
+        "confianza": 0.9372731447219849
+      },
+      {
+        "archivo": "fungica_malassezia_umn_2.jpg",
+        "condicion_esperada": "infecciones_fungicas",
+        "status": "ok",
+        "clase": "Fungal_infections",
+        "confianza": 0.8472030162811279
+      },
+      {
+        "archivo": "fungica_malassezia_umn_3.jpg",
+        "condicion_esperada": "infecciones_fungicas",
+        "status": "ok",
+        "clase": "Hypersensitivity",
+        "confianza": 0.8236458897590637
+      },
+      {
+        "archivo": "fungica_malassezia_umn_8.jpg",
+        "condicion_esperada": "infecciones_fungicas",
+        "status": "ok",
+        "clase": "Dermatitis",
+        "confianza": 0.8747081756591797
+      },
+      {
+        "archivo": "fungica_malassezia_umn_11.jpg",
+        "condicion_esperada": "infecciones_fungicas",
+        "status": "ok",
+        "clase": "ringworm",
+        "confianza": 0.9122738242149353
+      },
+      {
+        "archivo": "hipersensibilidad_atopia_umn_2.jpg",
+        "condicion_esperada": "hipersensibilidad",
+        "status": "ok",
+        "clase": "Hypersensitivity",
+        "confianza": 0.7549271583557129
+      },
+      {
+        "archivo": "hipersensibilidad_atopia_umn_4.jpg",
+        "condicion_esperada": "hipersensibilidad",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "hipersensibilidad_atopia_umn_5.jpg",
+        "condicion_esperada": "hipersensibilidad",
+        "status": "borrosa",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "hipersensibilidad_atopia_umn_7.jpg",
+        "condicion_esperada": "hipersensibilidad",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "hipersensibilidad_atopia_umn_8.jpg",
+        "condicion_esperada": "hipersensibilidad",
+        "status": "ok",
+        "clase": "Dermatitis",
+        "confianza": 0.6538751721382141
+      },
+      {
+        "archivo": "dermatitis_contacto_umn_1.jpg",
+        "condicion_esperada": "dermatitis",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "dermatitis_contacto_umn_2.jpg",
+        "condicion_esperada": "dermatitis",
+        "status": "ok",
+        "clase": "ringworm",
+        "confianza": 0.7986363768577576
+      },
+      {
+        "archivo": "dermatitis_hotspot_umn_1.jpg",
+        "condicion_esperada": "dermatitis",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "dermatitis_hotspot_umn_2.jpg",
+        "condicion_esperada": "dermatitis",
+        "status": "ok",
+        "clase": "Fungal_infections",
+        "confianza": 0.9546829462051392
+      },
+      {
+        "archivo": "dermatitis_pliegue_umn_3.jpg",
+        "condicion_esperada": "dermatitis",
+        "status": "ok",
+        "clase": "Hypersensitivity",
+        "confianza": 0.7092247605323792
+      },
+      {
+        "archivo": "sarna_umn_1.jpg",
+        "condicion_esperada": "fuera_de_clases",
+        "status": "ok",
+        "clase": "Dermatitis",
+        "confianza": 0.6210209727287292
+      },
+      {
+        "archivo": "sarna_umn_3.jpg",
+        "condicion_esperada": "fuera_de_clases",
+        "status": "ok",
+        "clase": "Hypersensitivity",
+        "confianza": 0.7648665904998779
+      },
+      {
+        "archivo": "sarna_umn_5.jpg",
+        "condicion_esperada": "fuera_de_clases",
+        "status": "ok",
+        "clase": "ringworm",
+        "confianza": 0.8429341316223145
+      },
+      {
+        "archivo": "sarna_umn_7.jpg",
+        "condicion_esperada": "fuera_de_clases",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "pioderma_umn_4.jpg",
+        "condicion_esperada": "fuera_de_clases",
+        "status": "ok",
+        "clase": "Dermatitis",
+        "confianza": 0.8925873041152954
+      },
+      {
+        "archivo": "sana_commons_1.jpg",
+        "condicion_esperada": "saludable",
+        "status": "ok",
+        "clase": "Healthy",
+        "confianza": 0.8552670478820801
+      },
+      {
+        "archivo": "sana_commons_2.jpg",
+        "condicion_esperada": "saludable",
+        "status": "ok",
+        "clase": "Healthy",
+        "confianza": 0.9994526505470276
+      },
+      {
+        "archivo": "sana_commons_3.jpg",
+        "condicion_esperada": "saludable",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "sana_commons_4.jpg",
+        "condicion_esperada": "saludable",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "sana_commons_5.jpg",
+        "condicion_esperada": "saludable",
+        "status": "ok",
+        "clase": "Healthy",
+        "confianza": 0.8568444848060608
+      },
+      {
+        "archivo": "control_borrosa.jpg",
+        "condicion_esperada": "control",
+        "status": "borrosa",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "control_gato.jpg",
+        "condicion_esperada": "control",
+        "status": "no_valida",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "control_piel_humana.jpg",
+        "condicion_esperada": "control",
+        "status": "baja_confianza",
+        "clase": null,
+        "confianza": null
+      },
+      {
+        "archivo": "control_objeto.jpg",
+        "condicion_esperada": "control",
+        "status": "no_valida",
+        "clase": null,
+        "confianza": null
+      }
+    ]
+  }
 }

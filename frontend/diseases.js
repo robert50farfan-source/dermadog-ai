@@ -16,10 +16,11 @@ const DISEASE_INFO = {
         recommendation: 'El veterinario puede confirmarlo con una citología y suele indicar champús o medicamentos antifúngicos. Mantenga la piel seca, sobre todo en los pliegues.'
     },
     Healthy: {
-        description: 'No se detectaron signos compatibles con las enfermedades que el modelo conoce.',
+        description: 'El modelo no encontró en la foto signos compatibles con las condiciones que evalúa. No equivale a confirmar que la piel esté sana.',
         signs: ['Piel sin enrojecimiento ni lesiones visibles', 'Pelaje uniforme'],
-        contagious: 'no',
-        contagiousText: 'No aplica.',
+        // Sin recuadro de contagio: el aviso de tiña ya cubre ese punto
+        contagious: null,
+        contagiousText: '',
         recommendation: 'Mantenga revisiones veterinarias periódicas, buena higiene y control antiparasitario. Si nota picor, olor o pérdida de pelo, consulte al veterinario aunque la foto no muestre lesiones.'
     },
     Hypersensitivity: {
