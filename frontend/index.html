@@ -4,8 +4,8 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>DermIA Canina | Diagnóstico Inteligente</title>
-    <link rel="stylesheet" href="styles.css?v=7">
+    <title>DermIA Canina | Clasificación Inteligente</title>
+    <link rel="stylesheet" href="styles.css?v=8">
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
     <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
 </head>
@@ -85,13 +85,21 @@
                 <div class="results-container" id="results">
                     <div id="diagnosis">
                         <div class="prediction-header">
-                            <h2>Diagnóstico</h2>
+                            <h2>Clasificación</h2>
                             <div class="confidence-badge">
                                 <span id="pred-conf">0%</span> Confianza
                             </div>
                         </div>
 
                         <h1 id="pred-class" class="disease-title">-</h1>
+
+                        <!-- Solo para la clase Healthy: el modelo no descarta una enfermedad -->
+                        <div id="healthy-warning" class="healthy-warning hidden">
+                            <i class="fa-solid fa-triangle-exclamation"></i>
+                            <p>Este resultado no descarta una enfermedad de la piel, en especial tiña (que también se
+                                contagia a personas). Si observa lesiones, pérdida de pelo o picazón, consulte a un
+                                médico veterinario.</p>
+                        </div>
 
                         <div class="top-predictions">
                             <h3>Probabilidades</h3>
@@ -151,8 +159,8 @@
                 <a href="https://www.kaggle.com/datasets/youssefmohmmed/dogs-skin-diseases-image-dataset" target="_blank" rel="noopener noreferrer">"Dog's skin diseases (Image Dataset)"</a> (Kaggle, licencia Apache 2.0)</p>
         </footer>
     </div>
-    <script src="diseases.js?v=7"></script>
-    <script src="script.js?v=7"></script>
+    <script src="diseases.js?v=8"></script>
+    <script src="script.js?v=8"></script>
 </body>
 
 </html>

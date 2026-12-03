@@ -32,6 +32,10 @@ const infoContagiousEl = document.getElementById('info-contagious');
 const infoContagiousLabelEl = document.getElementById('info-contagious-label');
 const infoContagiousTextEl = document.getElementById('info-contagious-text');
 const infoRecommendationEl = document.getElementById('info-recommendation');
+const healthyWarningEl = document.getElementById('healthy-warning');
+
+// Texto corto para la clase Healthy en la lista de probabilidades (el título usa el texto completo)
+const HEALTHY_SHORT_LABEL = 'Sin signos detectados';
 
 const CONTAGIOUS_LABELS = {
     si: '¿Es contagiosa? Sí',
@@ -271,6 +275,7 @@ async function analyzeImage(file) {
             gradcamImgEl.src = data.gradcam_image;
             renderTopPredictions(data.top || []);
             renderDiseaseInfo(data.class_key);
+            healthyWarningEl.classList.toggle('hidden', data.class_key !== 'Healthy');
             diagnosisEl.classList.remove('hidden');
             rejectionEl.classList.add('hidden');
         } else {
@@ -304,7 +309,7 @@ function renderTopPredictions(top) {
 
         const label = document.createElement('span');
         label.className = 'top-label';
-        label.textContent = item.label;
+        label.textContent = item.key === 'Healthy' ? HEALTHY_SHORT_LABEL : item.label;
 
         const bar = document.createElement('div');
         bar.className = 'top-bar';
@@ -338,7 +343,8 @@ function renderDiseaseInfo(classKey) {
     }));
 
     infoContagiousEl.className = `contagious ${info.contagious}`;
-    infoContagiousLabelEl.textContent = CONTAGIOUS_LABELS[info.contagious];
+    infoContagiousEl.classList.toggle('hidden', !info.contagious);
+    infoContagiousLabelEl.textContent = CONTAGIOUS_LABELS[info.contagious] || '';
     infoContagiousTextEl.textContent = info.contagiousText;
     infoRecommendationEl.textContent = info.recommendation;
 

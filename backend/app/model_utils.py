@@ -27,7 +27,8 @@ class ModeloNoDisponible(RuntimeError):
 CLASS_TRANSLATIONS = {
     "Dermatitis": "Dermatitis",
     "Fungal_infections": "Infecciones fúngicas",
-    "Healthy": "Saludable",
+    # No se afirma "sano": el modelo no descarta enfermedades (confunde tiña con Healthy)
+    "Healthy": "No se detectaron signos de las condiciones evaluadas",
     "Hypersensitivity": "Hipersensibilidad",
     "demodicosis": "Demodicosis",
     "ringworm": "Tiña"
